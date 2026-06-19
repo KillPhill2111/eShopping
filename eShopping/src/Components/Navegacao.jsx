@@ -1,9 +1,5 @@
-import './App.css';
-
 
 function Navegacao(){
-
-
 
     return(
         <>
@@ -13,10 +9,15 @@ function Navegacao(){
                         <a href="#">Início</a>
                     </li>
                     <li>
-                        <a href="#"></a>
+                        <a href="/produtos">Produtos</a>
                     </li>
-                    <li></li>
-                    <li></li>
+                    <li>
+                        <a href="/carrinho">Carrinho</a>
+                    </li>
+                    <li>
+                        <a href="/perfil">Minha Conta</a>
+                    </li>
+
                 </ul>
             </nav>
         </>
