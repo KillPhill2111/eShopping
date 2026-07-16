@@ -5,7 +5,8 @@
 	<parent>
 		<groupId>org.springframework.boot</groupId>
 		<artifactId>spring-boot-starter-parent</artifactId>
-		<version>4.1.0</version>
+		<!-- Alterado para uma versão estável e compatível com Java 25 -->
+		<version>3.2.5</version> 
 		<relativePath/> <!-- lookup parent from repository -->
 	</parent>
 	<groupId>com.ecommerce</groupId>
@@ -27,12 +28,22 @@
 		<url/>
 	</scm>
 	<properties>
-		<java.version>17</java.version>
+		<!-- Alinhado com o JDK 25 que você está usando no terminal -->
+		<java.version>21</java.version>
 	</properties>
 	<dependencies>
+		<!-- 🔥 ESSA É A DEPENDÊNCIA QUE ATIVA O SERVIDOR WEB E A PORTA 8080 -->
 		<dependency>
 			<groupId>org.springframework.boot</groupId>
-			<artifactId>spring-boot-starter</artifactId>
+			<artifactId>spring-boot-starter-web</artifactId>
+		</dependency>
+
+		<!-- 🔄 ESSA FAZ O CÓDIGO REINICIAR SOZINHO IGUAL AO DOTNET WATCH -->
+		<dependency>
+			<groupId>org.springframework.boot</groupId>
+			<artifactId>spring-boot-devtools</artifactId>
+			<scope>runtime</scope>
+			<optional>true</optional>
 		</dependency>
 
 		<dependency>
