@@ -28,17 +28,17 @@
 		<url/>
 	</scm>
 	<properties>
-		<!-- Alinhado com o JDK 25 que você está usando no terminal -->
+		
 		<java.version>21</java.version>
 	</properties>
 	<dependencies>
-		<!-- 🔥 ESSA É A DEPENDÊNCIA QUE ATIVA O SERVIDOR WEB E A PORTA 8080 -->
+		
 		<dependency>
 			<groupId>org.springframework.boot</groupId>
 			<artifactId>spring-boot-starter-web</artifactId>
 		</dependency>
 
-		<!-- 🔄 ESSA FAZ O CÓDIGO REINICIAR SOZINHO IGUAL AO DOTNET WATCH -->
+		
 		<dependency>
 			<groupId>org.springframework.boot</groupId>
 			<artifactId>spring-boot-devtools</artifactId>

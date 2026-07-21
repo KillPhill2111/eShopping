@@ -14,7 +14,7 @@ public class Produto {
 
     }
 
-    public Produto(Long id, String nome, String descricao, BigDecimal preco, Integer estoque, string urlImagem){
+    public Produto(Long id, String nome, String descricao, BigDecimal preco, Integer estoque, String urlImagem){
         this.id=id;
         this.nome=nome;
         this.descricao=descricao;
@@ -40,7 +40,7 @@ public class Produto {
     public void setEstoque (Integer estoque){this.estoque=estoque;}
 
     public String urlImagem(){return urlImagem;}
-    public void setUrlImagem(string urlImagem){this.urlImagem=urlImagem;}
+    public void setUrlImagem(String urlImagem){this.urlImagem=urlImagem;}
 
 
 }
