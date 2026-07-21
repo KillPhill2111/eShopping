@@ -1,0 +1,11 @@
+[33mb4ba2d5[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m, [m[1;31morigin/main[m[33m, [m[1;31morigin/HEAD[m[33m)[m HEAD@{0}: checkout: moving from appmod/java-upgrade-20260721132520 to main
+[33m8749160[m[33m ([m[1;31morigin/appmod/java-upgrade-20260721132520[m[33m, [m[1;32mappmod/java-upgrade-20260721132520[m[33m)[m HEAD@{1}: commit: 7º commit:: feat-- Criação de teste api e consolidação do front end
+[33m545e4f9[m HEAD@{2}: commit: 7º commit:: fix-- Atualização dos arquivos de controller e services
+[33mb4ba2d5[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m, [m[1;31morigin/main[m[33m, [m[1;31morigin/HEAD[m[33m)[m HEAD@{3}: checkout: moving from main to appmod/java-upgrade-20260721132520
+[33mb4ba2d5[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m, [m[1;31morigin/main[m[33m, [m[1;31morigin/HEAD[m[33m)[m HEAD@{4}: commit: 6º commit:: fix-- Correção da arquitetura das pastas
+[33ma3c95df[m HEAD@{5}: commit: 5º commit:: feat- Criação da classe Produto
+[33ma6658d2[m HEAD@{6}: commit: 4º commit:: feat- Estrutura do nack e front end organizados
+[33m79db6ca[m HEAD@{7}: commit: 3º commit- nova feat :: primeira versão do cabeçalho, navegação e barra de pesquisa
+[33m0bb7e18[m HEAD@{8}: commit: "segundo commit- Inicio da aplicação"
+[33m8360128[m HEAD@{9}: commit: Commit de inicialização do projeto- Front-end com react
+[33mae78936[m HEAD@{10}: commit (initial): Commit de inicialização do projeto- Front-end com react
