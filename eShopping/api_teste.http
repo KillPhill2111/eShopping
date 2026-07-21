@@ -1,0 +1,17 @@
+### Rota para listar produtos (GET)
+GET http://localhost:8080/produtos
+
+###
+
+### Rota para cadastrar um novo produto (POST)
+
+POST http://localhost:8080/produtos
+Content-Type: application/json
+
+{
+    "nome":"Headset Gamer HyperX",
+    "descricao":"Som Surround 7.1, Isolamento acústico",
+    "preco":450.00,
+    "estoque":15,
+    "urlImagem":"https://http2.mlstatic.com/D_NQ_NP_2X_877907-MLA95065970886_102025-F.webp"
+}
